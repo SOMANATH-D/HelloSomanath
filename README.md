@@ -28,7 +28,7 @@
 - 🤝 I’m looking for help with **Java Development and Microservices Architecture**  
 - 💬 Ask me about **Java, Spring Boot, Hibernate, RESTful APIs, and Microservices**  
 - 📫 How to reach me: **somanath8328@gmail.com**  
-- 📄 Know about my experiences: View My Resume *(Add your resume link here)*  
+- 📄 Know about my experiences: View My Resume *(https://github.com/SOMANATH-D/HelloSomanath/blob/main/SOMANATHDAS.pdf)*  
 
 
 <h3 align="left">Languages and Tools:</h3>
